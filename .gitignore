@@ -1,0 +1,10 @@
+node_modules
+dist
+*.local
+.DS_Store
+*.tsbuildinfo
+
+*.pdf
+*.csv
+private/
+.env*
