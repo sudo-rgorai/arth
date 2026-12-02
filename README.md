@@ -1,4 +1,4 @@
-# Arth — Grow Your World
+# Arth: Wealth Island
 
 A cozy, local-first game where your real savings grow a 3D world. This is the first demo: **ghost mode only** (a fictional sample portfolio, no real data).
 
